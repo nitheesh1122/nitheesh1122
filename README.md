@@ -1,16 +1,132 @@
-## Hi there 👋
+<!-- ANIMATED INTRO -->
+<div align="center">
 
-<!--
-**nitheesh1122/nitheesh1122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Nitheesh+Selvaraj+%F0%9F%91%8B;Software+Engineer+in+the+making;Building+%2F%2F+Learning+%2F%2F+Scaling;Turning+ideas+into+reality." alt="Typing SVG" />
 
-Here are some ideas to get you started:
+<p>
+  <a href="https://nitheeshselvaraj.dev">
+    <img src="https://img.shields.io/badge/PORTFOLIO-39D353?style=for-the-badge&logo=googlechrome&logoColor=black" />
+  </a>
+  <a href="https://github.com/nitheesh1122">
+    <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### `whoami`
+
+```java
+public class Nitheesh {
+
+    String role = "Computer Science Student";
+    String focus = "Software Engineering";
+    String primaryLanguage = "Java";
+
+    String[] interests = {
+        "Backend Engineering",
+        "Full Stack Development",
+        "Artificial Intelligence",
+        "System Design",
+        "DevOps & Scalability"
+    };
+
+    String mindset = "Learn. Build. Improve. Repeat.";
+}
+```
+
+### `01 / TECHNOLOGY`
+
+**LANGUAGES**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+
+**DEVELOPMENT**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+
+**DATABASES & INFRASTRUCTURE**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**AI & COMPUTER VISION**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+---
+
+### `02 / CURRENTLY EXPLORING`
+
+```text
+[01]  Data Structures & Algorithms
+[02]  Backend Architecture
+[03]  System Design & Scalability
+[04]  Docker & DevOps
+[05]  AI-powered Applications
+```
+
+---
+
+### `03 / GITHUB ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nitheesh1122&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitheesh1122&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=nitheesh1122&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+### `04 / CONTRIBUTION ACTIVITY`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nitheesh1122/nitheesh1122/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+
+</div>
+
+---
+
+### `05 / LET'S CONNECT`
+
+<div align="center">
+
+<a href="https://nitheeshselvaraj.dev">
+  <img src="https://img.shields.io/badge/Website-nitheeshselvaraj.dev-39D353?style=for-the-badge&logo=googlechrome&logoColor=black" />
+</a>
+
+<a href="https://github.com/nitheesh1122">
+  <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Have an interesting idea? Let's build something.**
+
+*Building today. Scaling tomorrow.*
+
+<img src="https://komarev.com/ghpvc/?username=nitheesh1122&style=flat-square&color=39D353&label=PROFILE+VIEWS" />
+
+</div>
